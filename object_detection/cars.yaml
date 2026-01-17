@@ -1,0 +1,6 @@
+path: object_detection/data
+train: images
+val: images
+
+nc: 1  # number of classes
+names: ['car']
